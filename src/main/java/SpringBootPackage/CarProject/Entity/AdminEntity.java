@@ -16,9 +16,7 @@ public class AdminEntity {
     private String role;
     @Column(nullable = false,name="password")
     private String password;
-
-    public AdminEntity(String adminid, String name, String age, String role, String password) {
-    }
+    
 
     public AdminEntity(int serialno, String adminid, String name, String age, String role, String password) {
         this.serialno = serialno;
@@ -27,6 +25,10 @@ public class AdminEntity {
         this.age = age;
         this.role = role;
         this.password = password;
+    }
+
+    public AdminEntity() {
+
     }
 
     public int getSerialno() {
