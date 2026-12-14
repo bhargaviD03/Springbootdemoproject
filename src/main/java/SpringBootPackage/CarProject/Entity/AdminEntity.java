@@ -18,16 +18,16 @@ public class AdminEntity {
     private String password;
 
 
-    public AdminEntity(int serialno, String adminid, String name, String age, String role, String password) {
-        this.serialno = serialno;
+    public AdminEntity(String adminid, String name, String age, String role, String password) {
         this.adminid = adminid;
         this.name = name;
         this.age = age;
         this.role = role;
         this.password = password;
     }
+    
 
-    public AdminEntity(String adminid, String name, String age, String role, String password) {
+    public AdminEntity() {
 
     }
 

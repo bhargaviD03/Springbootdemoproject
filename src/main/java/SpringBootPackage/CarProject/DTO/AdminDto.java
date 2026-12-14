@@ -14,8 +14,7 @@ public class AdminDto {
 
     }
 
-    public AdminDto(int serialno, String adminid, String name, String age, String role, String password) {
-        this.serialno = serialno;
+    public AdminDto( String adminid, String name, String age, String role, String password) {
         this.adminid = adminid;
         this.name = name;
         this.age = age;
