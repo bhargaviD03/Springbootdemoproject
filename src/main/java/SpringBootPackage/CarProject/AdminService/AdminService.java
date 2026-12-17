@@ -20,6 +20,6 @@ public class AdminService {
         register.setRole(dto.getRole());
         register.setPassword(dto.getPassword());
         Repository.save(register);
-        return "Registration Successful ";
+        return "Registration Successful";
     }
 }
