@@ -1,7 +1,5 @@
 package SpringBootPackage.CarProject.DTO;
 
-import jakarta.persistence.Column;
-
 public class AdminDto {
     private int serialno;
     private String adminid;
@@ -9,10 +7,6 @@ public class AdminDto {
     private String age;
     private String role;
     private String password;
-
-    public AdminDto() {
-
-    }
 
     public AdminDto( String adminid, String name, String age, String role, String password) {
         this.adminid = adminid;
@@ -22,6 +16,9 @@ public class AdminDto {
         this.password = password;
     }
 
+    public AdminDto() {
+
+    }
     public int getSerialno() {
         return serialno;
     }

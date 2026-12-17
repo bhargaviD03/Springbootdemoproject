@@ -1,7 +1,7 @@
 package SpringBootPackage.CarProject.Entity;
 
 import jakarta.persistence.*;
-
+import org.hibernate.annotations.ColumnDefault;
 
 @Entity
 @Table(name="admin")
@@ -25,7 +25,7 @@ public class AdminEntity {
         this.role = role;
         this.password = password;
     }
-    
+
 
     public AdminEntity() {
 

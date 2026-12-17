@@ -1,25 +1,21 @@
 package SpringBootPackage.CarProject.Controller;
 
-import SpringBootPackage.CarProject.AdminService.adminService;
+import SpringBootPackage.CarProject.AdminService.AdminService;
 import SpringBootPackage.CarProject.DTO.AdminDto;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.web.bind.annotation.*;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@CrossOrigin // to connect frontend url to backend
-@RequestMapping("/admin") //
+@RequestMapping("/admin")
+
 public class AdminController {
-    // request or response => GetMapping=select,PostMapping=insert,PutMapping=delete,update
-    @GetMapping("/get") //
-    public String message(){
-
-        return "Hello World!";
-    }
     @Autowired
-    private adminService Adminservice;
+    private AdminService service;
     @PostMapping("/register")
-    public String AdminRegister(@RequestBody AdminDto adminDto){
-        return Adminservice.Adminregisterlogic(adminDto);
+    public String  registerLogic(@RequestBody AdminDto dto){
+        return service.RegisterLogic(dto);
     }
-
 }
