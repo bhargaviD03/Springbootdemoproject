@@ -6,6 +6,8 @@ import SpringBootPackage.CarProject.Repository.AdminRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
+import java.util.List;
+
 
 @Service
 public class AdminService {
@@ -21,5 +23,10 @@ public class AdminService {
         register.setPassword(dto.getPassword());
         Repository.save(register);
         return "Registration Successful";
+    }
+
+
+    public List<AdminEntity> DisplayAll(){
+        return Repository.findAll();
     }
 }

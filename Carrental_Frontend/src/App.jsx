@@ -5,7 +5,7 @@ import Register from "./Components/Register.jsx";
 function App() {
 
   return (
-    <>9 as
+    <>
     <Register />
     </>
   )
