@@ -25,4 +25,5 @@ public class AdminController {
     public List<AdminEntity> getAll(){
         return service.DisplayAll();
     }
+
 }
