@@ -22,7 +22,7 @@ public class AdminController {
     }
 
     @GetMapping("/all")
-    public List<AdminEntity> displayAll(){
+    public List<AdminEntity> getAll(){
         return service.DisplayAll();
     }
 }

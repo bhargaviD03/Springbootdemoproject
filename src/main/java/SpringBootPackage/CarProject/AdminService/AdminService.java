@@ -1,13 +1,10 @@
 package SpringBootPackage.CarProject.AdminService;
-
 import SpringBootPackage.CarProject.DTO.AdminDto;
 import SpringBootPackage.CarProject.Entity.AdminEntity;
 import SpringBootPackage.CarProject.Repository.AdminRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
-
 import java.util.List;
-
 
 @Service
 public class AdminService {
@@ -25,8 +22,8 @@ public class AdminService {
         return "Registration Successful";
     }
 
-
     public List<AdminEntity> DisplayAll(){
         return Repository.findAll();
     }
+
 }
