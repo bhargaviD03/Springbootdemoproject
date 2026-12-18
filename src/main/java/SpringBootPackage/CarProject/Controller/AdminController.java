@@ -3,6 +3,7 @@ package SpringBootPackage.CarProject.Controller;
 import SpringBootPackage.CarProject.AdminService.AdminService;
 import SpringBootPackage.CarProject.DTO.AdminDto;
 import SpringBootPackage.CarProject.Entity.AdminEntity;
+import org.hibernate.internal.util.Optional;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
@@ -26,4 +27,8 @@ public class AdminController {
         return service.DisplayAll();
     }
 
+    @GetMapping("/id/{id}")
+    public Optional<AdminEntity> getById(@PathVariable String adminid){
+        return service.getById(adminid);
+    }
 }
