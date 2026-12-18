@@ -2,13 +2,11 @@ package SpringBootPackage.CarProject.AdminService;
 import SpringBootPackage.CarProject.DTO.AdminDto;
 import SpringBootPackage.CarProject.Entity.AdminEntity;
 import SpringBootPackage.CarProject.Repository.AdminRepository;
-import org.hibernate.internal.util.Optional;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
-import org.springframework.web.bind.annotation.PathVariable;
-import org.springframework.web.service.annotation.PatchExchange;
 
 import java.util.List;
+import java.util.Optional;
 
 @Service
 public class AdminService {
@@ -30,7 +28,8 @@ public class AdminService {
         return Repository.findAll();
     }
 
-    public Optional<AdminEntity> getById(String adminid){
-        return Repository.getParticularById(adminid);
+    public Optional<AdminEntity> getParticularById(String adminid){
+        return Repository.findByAdminid(adminid);
     }
+
 }

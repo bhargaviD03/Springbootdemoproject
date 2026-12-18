@@ -3,11 +3,11 @@ package SpringBootPackage.CarProject.Controller;
 import SpringBootPackage.CarProject.AdminService.AdminService;
 import SpringBootPackage.CarProject.DTO.AdminDto;
 import SpringBootPackage.CarProject.Entity.AdminEntity;
-import org.hibernate.internal.util.Optional;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
+import java.util.Optional;
 
 @RestController
 @CrossOrigin
@@ -28,7 +28,7 @@ public class AdminController {
     }
 
     @GetMapping("/id/{id}")
-    public Optional<AdminEntity> getById(@PathVariable String adminid){
-        return service.getById(adminid);
+    public Optional<AdminEntity> getById(@PathVariable("id") String adminid){
+        return service.getParticularById(adminid);
     }
 }
